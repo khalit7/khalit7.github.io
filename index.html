@@ -487,11 +487,13 @@
                     <div class="card-body">
                         <h3>sudani_lm <span class="tag">in progress</span></h3>
                         <p>
-                            A language model for Sudanese Arabic, trained from scratch. Trains its
-                            own tokenizer, pretrains a decoder-only transformer (4 layers, 512-dim,
-                            8 heads, 1k context) on Arabic text, then finetunes on Sudanese dialect
-                            chat. Config-driven runs with pluggable model and dataset classes,
-                            MMLU checks and temperature-swept generation samples during training.
+                            A language model for Sudanese Arabic, trained from scratch on my own
+                            two-GPU workstation. Trains its own 32k BPE tokenizer, pretrains a
+                            110M-parameter decoder-only transformer (12 layers, 768-dim, RoPE,
+                            SwiGLU) on 5B Arabic tokens at 60% MFU, then continues pretraining on
+                            Sudanese text and finetunes on dialect chat, with each data decision
+                            settled by ablation. Configs and results for every stage are in the
+                            README.
                         </p>
                         <p class="repo"><a href="https://github.com/khalit7/sudani_lm">Repository
                                 &rarr;</a></p>
@@ -502,13 +504,13 @@
                     <div class="card-body">
                         <h3>transcribed-transformer <span class="tag">in progress</span></h3>
                         <p>
-                            Research comparing bidirectional encoders against causal language models
-                            for structured question answering over speech transcripts, and testing
-                            whether pretraining on transcript-like text helps on ASR output. Five
-                            experimental arms including controlled ablations, distributed training
-                            configs, an evaluation harness with faithfulness metrics, and every run
-                            written up as hypothesis then verdict. Early results suggest
-                            encoder-decoders outperform decoder-only models; experiments are ongoing.
+                            Research on where model capacity should go when a model reads a long
+                            speech transcript and writes a short structured answer citing the lines
+                            that support it. Encoder-decoder and decoder-only models trained under
+                            one recipe, up to 3.8B parameters with FSDP2, with every run written up
+                            as hypothesis then verdict. At matched size the encoder-decoders lead,
+                            and decoder-only models need about twice the parameters to catch up
+                            (one seed per cell).
                         </p>
                         <p class="repo"><a
                                 href="https://github.com/khalit7/transcribed-transformer">Repository
