@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>My technical knowledge base: Learning from AI — Khalid Salman</title>
+    <meta name="description" content="How I built a knowledge base that AI agents write for me: weekly tech news, paper pages and topics, shaped by how I like to learn. Steps to build yours." />
+    <meta name="author" content="Khalid Salman" />
+    <link rel="canonical" href="https://levelup.gitconnected.com/my-technical-knowledge-base-learning-from-ai-86bef5ef3420" />
+
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="My technical knowledge base: Learning from AI" />
+    <meta property="og:description" content="How I built a knowledge base that AI agents write for me: weekly tech news, paper pages and topics, shaped by how I like to learn. Steps to build yours." />
+    <meta property="og:url" content="https://khalit7.github.io/writing/technical-knowledge-base.html" />
+    <meta property="og:image" content="https://khalit7.github.io/writing/images/kb-00-cover.png" />
+    <meta property="article:published_time" content="2026-12-04" />
+    <meta property="article:modified_time" content="2026-12-04" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="My technical knowledge base: Learning from AI" />
+    <meta name="twitter:description" content="How I built a knowledge base that AI agents write for me: weekly tech news, paper pages and topics, shaped by how I like to learn. Steps to build yours." />
+    <meta name="twitter:image" content="https://khalit7.github.io/writing/images/kb-00-cover.png" />
+
+    <style>
+    :root{--bg:#ffffff;--bg-soft:#f6f7f9;--fg:#1c1f24;--fg-muted:#5b626d;--accent:#1f3a5f;
+      --accent-soft:#e8edf4;--rule:#e3e6ea;--radius:10px;--measure:44rem}
+    @media (prefers-color-scheme:dark){:root{--bg:#14171b;--bg-soft:#1b1f25;--fg:#e8eaed;
+      --fg-muted:#a3abb6;--accent:#8ab4e8;--accent-soft:#22303f;--rule:#2c323a}}
+    *,*::before,*::after{box-sizing:border-box}
+    html{-webkit-text-size-adjust:100%}
+    body{margin:0;padding:0 1.25rem 4rem;background:var(--bg);color:var(--fg);
+      font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,
+      "Noto Sans",sans-serif;font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
+    .wrap{max-width:var(--measure);margin:0 auto}
+    a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:2px}
+    a:hover{text-decoration:none}
+    h1,h2,h3{line-height:1.25;margin:0;font-weight:650;letter-spacing:-0.01em}
+    p{margin:0 0 1.15rem}
+    .back{display:inline-block;margin:2.5rem 0 0;font-size:0.93rem;font-weight:550;
+      text-decoration:none;color:var(--fg-muted)}
+    .back:hover{color:var(--accent)}
+    header.post{padding:1.75rem 0 2rem;border-bottom:1px solid var(--rule);margin-bottom:2.5rem}
+    header.post h1{font-size:clamp(1.75rem,4.4vw,2.35rem)}
+    .subtitle{color:var(--fg-muted);font-size:1.1rem;margin:0.9rem 0 0}
+    .meta{color:var(--fg-muted);font-size:0.9rem;margin-top:1.1rem}
+    article h2{font-size:1.35rem;margin:2.75rem 0 1rem;letter-spacing:-0.01em}
+    article h3{font-size:1.1rem;margin:2rem 0 0.75rem}
+    article strong{font-weight:600}
+    figure{margin:2rem 0}
+    figure img{display:block;width:100%;height:auto;border-radius:var(--radius);
+      border:1px solid var(--rule)}
+    figcaption{color:var(--fg-muted);font-size:0.88rem;margin-top:0.6rem;line-height:1.5}
+    .table-scroll{overflow-x:auto;margin:1.75rem 0;border:1px solid var(--rule);
+      border-radius:var(--radius)}
+    table{border-collapse:collapse;width:100%;font-size:0.94rem;min-width:30rem}
+    th,td{text-align:left;padding:0.6rem 0.9rem;border-bottom:1px solid var(--rule)}
+    thead th{background:var(--bg-soft);font-weight:600;white-space:nowrap}
+    tbody tr:last-child td{border-bottom:0}
+    td:last-child,th:last-child{text-align:right;white-space:nowrap}
+    ul{padding-left:1.15rem;margin:0 0 1.15rem}
+    li{margin-bottom:0.55rem}
+    code{background:var(--bg-soft);border:1px solid var(--rule);border-radius:4px;
+      padding:0.1rem 0.35rem;font-size:0.9em;
+      font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+    .appendix-rule{border:0;border-top:1px solid var(--rule);margin:3rem 0 0}
+    footer{margin-top:3.5rem;padding-top:1.5rem;border-top:1px solid var(--rule);
+      color:var(--fg-muted);font-size:0.9rem;display:flex;justify-content:space-between;
+      gap:1rem;flex-wrap:wrap}
+    </style>
+</head>
+
+<body>
+    <div class="wrap">
+        <a class="back" href="../">&larr; Khalid Salman</a>
+
+        <header class="post">
+            <h1>My technical knowledge base: Learning from AI</h1>
+            <p class="subtitle">I taught AI how I like to learn. Now I learn new topics faster and stay up to date without trying.</p>
+            <p class="meta"><time datetime="2026-12-04">4 December 2026</time> &middot; <a href="https://levelup.gitconnected.com/my-technical-knowledge-base-learning-from-ai-86bef5ef3420">Also on Medium</a></p>
+        </header>
+
+        <article>
+<figure><img src="images/kb-00-cover.png" alt="The Transformer's encoder and decoder stacks in 3D on a dark background, with arcs carrying the encoder's keys and values into each decoder layer" loading="lazy" /><figcaption>The Transformer from my knowledge base&rsquo;s page on Attention Is All You Need. Screenshot by the author.</figcaption></figure>
+<p>For most of my post-university years, learning a new technical topic has had two halves:</p>
+<ul>
+<li>Hearing about the topic: for me it is usually through a newsletter (TLDR, the Medium digests, etc …), a mention at work, or a random TikTok video. The problem was that sometimes I simply missed it, and I felt late to the party. So staying up to date took an active effort.</li>
+<li>Learning the topic: before AI, I used blog posts extensively to understand things. After AI, I still use blog posts, but I found myself conversing and debating with an AI about the topic more and more. The problem was that it was slow. I always had two tabs open: one for the original (whether that&rsquo;s a paper, an article or anything else) and one for the AI (mostly Claude or Gemini).</li>
+</ul>
+<p>This post is about how my <a href="https://khalit7.github.io/technical_knowledge_base/">technical knowledge base</a> solved both problems for me. It&rsquo;s a public website of interactive pages that AI agents write for me.</p>
+<h3>In this post</h3>
+<ul>
+<li>The system in one picture</li>
+<li>Part 1: Staying up to date</li>
+<li>Part 2: Learning new topics faster</li>
+<li>How to build your own</li>
+</ul>
+<h2>The system in one picture</h2>
+<figure><img src="images/kb-01-system.png" alt="My preferences at the top, feeding two flows: the weekly run, which keeps me up to date, and what I ask for, which makes me learn faster" loading="lazy" /><figcaption>My preferences, and the two things that happen with them. Diagram by the author.</figcaption></figure>
+<p>It starts with my preferences which I wrote down once. The agents are Claude Code sessions, and each one reads these files before it does anything:</p>
+<ul>
+<li>How I learn: the starting point I want for each area, with the intuition and a picture first, then the detail and the evidence.</li>
+<li>The visual rules: a visual beside every core idea, an animation only when the change is the point, 3D only when depth carries information.</li>
+<li>The topics I want to learn: 24 so far, for example LLM training and post-training, reinforcement learning, CUDA and GPU programming.</li>
+<li>The writers and blogs I follow: Sebastian Raschka, Lilian Weng, Andrej Karpathy and others, plus the labs&rsquo; research blogs.</li>
+<li>What&rsquo;s relevant and what isn&rsquo;t: AI, ML and major big-tech moves are in. General startup news, gadgets, sponsored items and shallow rehashes are out.</li>
+</ul>
+<p>Then two things happen.</p>
+<ul>
+<li><strong>The weekly run: its main job is to keep me up to date.</strong> Every Monday, a Claude routine reads my newsletters (read-only: TLDR, The Batch, Towards Data Science, the Medium digests and similar), the writers and blogs I follow, and the open web. Given my preferences, it decides what is relevant to me. Then it generates the week&rsquo;s news issue, ready for me to read while enjoying my morning coffee.</li>
+<li><strong>What I ask for: its main job is to make me learn faster.</strong> Any day of the week I can open a session and ask for a specific topic. The agents ask back before they build anything: where I&rsquo;m starting from, and what I want to be able to do with it. Then they write the topic under the same preferences.</li>
+</ul>
+<p>It took a bit of time and experimentation to get it right and tune it to my learning preferences, but once it worked, it really worked!</p>
+<h2>Part 1: Staying up to date</h2>
+<p>This is the part I use the most. The weekly run produces a tech news issue, and any interesting papers or articles get a page explaining them. I spend every Monday morning reading the week&rsquo;s tech news, and the rest of the week reading the new papers and articles.</p>
+<h3>The tech news issue</h3>
+<p>It opens with a short paragraph on what the week was about, then five to seven stories. Each story is a card: the news in one sentence, the numbers that matter, one line on why it matters, the primary source, and the page in my knowledge base that it updated.</p>
+<figure><img src="images/kb-03-issue.png" alt="The 30 November issue: a paragraph on the week, then two story cards, each with its numbers, a Why it matters line, its sources and the page it updated" loading="lazy" /><figcaption>The 30 November issue: the week in one paragraph, then the first two of its seven stories. Screenshot by the author.</figcaption></figure>
+<h3>Paper and article pages</h3>
+<p>A paper or an article only gets its own page when it&rsquo;s central to a topic I am interested in. A less central one stays as a link in the tech news issue.</p>
+<p>Let&rsquo;s take as an example a paper that most people in AI have read or at least heard of, <a href="https://khalit7.github.io/technical_knowledge_base/p/3c65c17b0d0d81999af7f16f8ed8ee9e/">Attention Is All You Need</a>. Its page opens with the idea in one sentence with a verdict on how far to trust it. Below that is the paper&rsquo;s base model, built in 3D, with the explanation in seven steps beside it.</p>
+<figure><img src="images/kb-04-paper.gif" alt="Animation: the top of the Attention Is All You Need page, with its three headline numbers and the idea in one sentence, and below it the 3D encoder and decoder playing step by step" loading="lazy" /><figcaption>The Attention Is All You Need page from the technical knowledge base</figcaption></figure>
+<p>Sometimes I want the PDF too. Every paper page links to the original, which opens inside the site as the PDF from arXiv. An AI assistant is built into the page. I can highlight a paragraph and ask questions about it, and the full conversation stays there as a note next to its highlight. This isn&rsquo;t specific to the paper page. It works on every page of the knowledge base. It runs on a Claude API key, so to try it on my site you&rsquo;d add your own.</p>
+<figure><img src="images/kb-05-reader-buddy.png" alt="The original Attention Is All You Need PDF in the site's reader, with one sentence highlighted and Claude's answer to a question about it in a note beside the page" loading="lazy" /><figcaption>The original paper in the pdf reader: a highlighted sentence from section 3.2.1, and Claude&rsquo;s answer beside it. Screenshot by the author.</figcaption></figure>
+<h2>Part 2: Learning new topics faster</h2>
+<p>I go to the second part when I want to learn a topic properly. Every topic here is one I asked for. The Monday run can propose a topic too, but it never builds one without me.</p>
+<p>All topics sit in a learning map that lays them out in the order to study them.</p>
+<figure><img src="images/kb-09-learning-map.png" alt="The learning map: a grid of 16 topic cards in layer 1, 5 in layer 2 and 3 in layer 3, with coloured lines from each topic to the ones it needs" loading="lazy" /><figcaption>The learning map: 16 topics to start anywhere, 5 that build on them, and 3 more on top. Screenshot by the author.</figcaption></figure>
+<p>Each topic has a root page that maps the subject and compares the options, and child pages that go deep on one thing each. Take the <a href="https://khalit7.github.io/technical_knowledge_base/p/3fd5c17b0d0d8172b490dc9f9ac281df/">LLM architecture</a> topic as an example: its root page maps what is inside a large language model, and its ten child pages each teach one part, such as attention variants, mixture of experts and tokenizers.</p>
+<figure><img src="images/kb-07-topic-tree.png" alt="The LLM architecture root page at the top, with lines down to its ten child pages in two rows of five, from The transformer from zero to the LLM architecture gallery" loading="lazy" /><figcaption>The LLM architecture topic: its root page and its ten child pages. Screenshots by the author</figcaption></figure>
+<p>Every page teaches the way I asked for, with the intuition and a picture first, and when something still isn&rsquo;t clear I highlight it and ask the AI assistant right there, on the page I&rsquo;m reading.</p>
+<h2>How to build your own</h2>
+<p>Everything lives in one <a href="https://github.com/khalit7/technical_knowledge_base">GitHub repository</a>. It holds the pages, each one a self-contained HTML file, and next to them the skills the agents follow: written instructions for how to write a page, run the weekly update and publish. That is also where my preferences are written down. You can follow the steps below to build your own:</p>
+<ol>
+<li><strong>Fork the repo.</strong> The fork comes with all my pages, more than 500 MB of them.</li>
+<li><strong>Ask your agent of choice (I used Claude) to explain it and list what is mine.</strong> Have it walk you through how the repo works, then list every preference that you should change: how I learn, the visual rules, the topics, the writers and newsletters I follow, and what counts as relevant. Ask for the parts tied to my accounts too. The weekly update reads and writes my Notion workspace, which holds an index of the pages and a dated row saying how far the last update got, and my Notion ids are written into the skill.</li>
+<li><strong>Make it yours.</strong> Rewrite those preferences, point the Notion parts at your own workspace or have the agent take them out, and have it clear out my topics and issues.</li>
+<li><strong>Turn on GitHub Pages (optional).</strong> Each page is a self-contained HTML file, so you can read the pages straight from the repo. Publish them only if you want the site on your other devices or want to share it. To publish, enable Actions on the fork. Then, in the repo&rsquo;s settings, under Pages, set the source to GitHub Actions. On every push to the main branch that changes a page or the site&rsquo;s code, a workflow builds the site, adds full-text search with Pagefind, and deploys it.</li>
+<li><strong>Ask for your first topic.</strong> Open a Claude Code session in the repo and say what you want to learn in a few lines. The page-writing skill (<code>.claude/skills/explainer-page</code>) asks where you&rsquo;re starting from, then builds the root page and its child pages. Start small, with one topic.</li>
+<li><strong>Schedule the weekly run as a Claude routine (or the equivalent from other providers).</strong> Mine runs every Monday at 07:00 UTC. It can push to the main branch, and it reads Gmail with every tool that can send, draft, label or delete switched off. Its prompt: read the repo&rsquo;s instruction file (<code>CLAUDE.md</code>), run the weekly update skill (<code>.claude/skills/update-kb</code>) end to end, and never publish a page whose checks fail. Describe the routine you want in a Claude Code session and Claude sets it up (the <code>/schedule</code> command does the same thing).</li>
+<li><strong>Add your own Claude API key for the AI assistant (optional).</strong> Without a key everything is still there to read, and API use is billed per message, separately from a Claude subscription. The in-page AI assistant is one JavaScript file that calls the Claude API straight from the browser, and the key stays in your browser.</li>
+<li><strong>Sync your notes across devices (optional).</strong> This only matters if you use the assistant on more than one device. Without it, your notes stay on the device you made them on. Create a private GitHub repo for your notes, and a fine-grained GitHub token that can read and write only that repo&rsquo;s contents. In the assistant&rsquo;s settings, replace the default notes repo (it&rsquo;s mine) with yours, and paste the token as the sync key on every device you read on. Your highlights, notes and conversations then show up on all of them, and the token stays in the browser.</li>
+<li><strong>Let the rules grow from what the agents get wrong.</strong> Treat the prompt like code. Mine has already been rewritten as the runs showed me what needed spelling out.</li>
+</ol>
+<p>The whole <a href="https://khalit7.github.io/technical_knowledge_base/">site</a> is public, so you can look before you build. Open this week&rsquo;s issue and one topic, and see if this way of learning suits you.</p>
+        </article>
+
+        <footer>
+            <span>Khalid Salman &mdash; London, UK</span>
+            <span>Built by hand. No trackers.</span>
+        </footer>
+    </div>
+</body>
+
+</html>
