@@ -502,18 +502,22 @@
 
                 <article class="card">
                     <div class="card-body">
-                        <h3>transcribed-transformer <span class="tag">in progress</span></h3>
+                        <h3>encoder-decoder-vs-decoder-only <span class="tag">in progress</span></h3>
                         <p>
-                            Research on where model capacity should go when a model reads a long
-                            speech transcript and writes a short structured answer citing the lines
-                            that support it. Encoder-decoder and decoder-only models trained under
-                            one recipe, up to 3.8B parameters with FSDP2, with every run written up
-                            as hypothesis then verdict. At matched size the encoder-decoders lead,
-                            and decoder-only models need about twice the parameters to catch up
-                            (one seed per cell).
+                            Where should the parameters go in a model that reads a long conversation
+                            transcript and writes a short structured answer citing the lines that
+                            support it? Encoder-decoder pairs against decoder-only models, 0.27B to
+                            4.15B parameters (the largest trained under FSDP2). At 1.27B the
+                            encoder-heavy pair beats the decoder-heavy one, and a T5Gemma&nbsp;2
+                            encoder bolted onto Gemma&nbsp;3 270M beats Gemma&nbsp;3 1B. One seed
+                            per run. The labelled dataset and three models are on
+                            <a href="https://huggingface.co/collections/khalit/encoder-decoder-vs-decoder-only-on-transcript-qa">Hugging Face</a>,
+                            and it is written up in two posts:
+                            <a href="writing/encoder-decoder-vs-decoder-only.html">encoder-decoder vs decoder-only</a>
+                            and <a href="writing/encoder-in-front-of-decoder-only.html">an encoder in front of Gemma&nbsp;3</a>.
                         </p>
                         <p class="repo"><a
-                                href="https://github.com/khalit7/transcribed-transformer">Repository
+                                href="https://github.com/khalit7/encoder-decoder-vs-decoder-only">Repository
                                 &rarr;</a></p>
                     </div>
                 </article>
