@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Opus 5.6’s Safeguards Are Wider Than I Expected ! — Khalid Salman</title>
+    <meta name="description" content="Claude Opus 5.6 blocked my course on LLM architecture as frontier AI work. What happened, what the log said, and how I continued with Opus 5.5." />
+    <meta name="author" content="Khalid Salman" />
+    <link rel="canonical" href="https://levelup.gitconnected.com/claude-opus-5-6-safeguards-frontier-llm-fe78fec9889c" />
+
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="Opus 5.6’s Safeguards Are Wider Than I Expected !" />
+    <meta property="og:description" content="Claude Opus 5.6 blocked my course on LLM architecture as frontier AI work. What happened, what the log said, and how I continued with Opus 5.5." />
+    <meta property="og:url" content="https://khalit7.github.io/writing/opus-5-6-safeguards.html" />
+    <meta property="og:image" content="https://khalit7.github.io/writing/images/of-fig-course-plan.png" />
+    <meta property="article:published_time" content="2026-12-22" />
+    <meta property="article:modified_time" content="2026-12-22" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Opus 5.6’s Safeguards Are Wider Than I Expected !" />
+    <meta name="twitter:description" content="Claude Opus 5.6 blocked my course on LLM architecture as frontier AI work. What happened, what the log said, and how I continued with Opus 5.5." />
+    <meta name="twitter:image" content="https://khalit7.github.io/writing/images/of-fig-course-plan.png" />
+
+    <style>
+    :root{--bg:#ffffff;--bg-soft:#f6f7f9;--fg:#1c1f24;--fg-muted:#5b626d;--accent:#1f3a5f;
+      --accent-soft:#e8edf4;--rule:#e3e6ea;--radius:10px;--measure:44rem}
+    @media (prefers-color-scheme:dark){:root{--bg:#14171b;--bg-soft:#1b1f25;--fg:#e8eaed;
+      --fg-muted:#a3abb6;--accent:#8ab4e8;--accent-soft:#22303f;--rule:#2c323a}}
+    *,*::before,*::after{box-sizing:border-box}
+    html{-webkit-text-size-adjust:100%}
+    body{margin:0;padding:0 1.25rem 4rem;background:var(--bg);color:var(--fg);
+      font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,
+      "Noto Sans",sans-serif;font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
+    .wrap{max-width:var(--measure);margin:0 auto}
+    a{color:var(--accent);text-decoration-thickness:1px;text-underline-offset:2px}
+    a:hover{text-decoration:none}
+    h1,h2,h3{line-height:1.25;margin:0;font-weight:650;letter-spacing:-0.01em}
+    p{margin:0 0 1.15rem}
+    .back{display:inline-block;margin:2.5rem 0 0;font-size:0.93rem;font-weight:550;
+      text-decoration:none;color:var(--fg-muted)}
+    .back:hover{color:var(--accent)}
+    header.post{padding:1.75rem 0 2rem;border-bottom:1px solid var(--rule);margin-bottom:2.5rem}
+    header.post h1{font-size:clamp(1.75rem,4.4vw,2.35rem)}
+    .subtitle{color:var(--fg-muted);font-size:1.1rem;margin:0.9rem 0 0}
+    .meta{color:var(--fg-muted);font-size:0.9rem;margin-top:1.1rem}
+    article h2{font-size:1.35rem;margin:2.75rem 0 1rem;letter-spacing:-0.01em}
+    article h3{font-size:1.1rem;margin:2rem 0 0.75rem}
+    article strong{font-weight:600}
+    figure{margin:2rem 0}
+    figure img{display:block;width:100%;height:auto;border-radius:var(--radius);
+      border:1px solid var(--rule)}
+    figcaption{color:var(--fg-muted);font-size:0.88rem;margin-top:0.6rem;line-height:1.5}
+    .table-scroll{overflow-x:auto;margin:1.75rem 0;border:1px solid var(--rule);
+      border-radius:var(--radius)}
+    table{border-collapse:collapse;width:100%;font-size:0.94rem;min-width:30rem}
+    th,td{text-align:left;padding:0.6rem 0.9rem;border-bottom:1px solid var(--rule)}
+    thead th{background:var(--bg-soft);font-weight:600;white-space:nowrap}
+    tbody tr:last-child td{border-bottom:0}
+    td:last-child,th:last-child{text-align:right;white-space:nowrap}
+    ul{padding-left:1.15rem;margin:0 0 1.15rem}
+    li{margin-bottom:0.55rem}
+    code{background:var(--bg-soft);border:1px solid var(--rule);border-radius:4px;
+      padding:0.1rem 0.35rem;font-size:0.9em;
+      font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+    pre{background:var(--bg-soft);border:1px solid var(--rule);border-radius:var(--radius);
+      padding:0.9rem 1rem;margin:0 0 1.15rem;overflow-x:auto;line-height:1.5}
+    pre code{background:none;border:0;padding:0;font-size:0.85rem}
+    blockquote{margin:0 0 1.15rem;padding:0.1rem 0 0.1rem 1.1rem;border-left:3px solid var(--accent);
+      color:var(--fg-muted)}
+    blockquote p{margin:0}
+    .appendix-rule{border:0;border-top:1px solid var(--rule);margin:3rem 0 0}
+    footer{margin-top:3.5rem;padding-top:1.5rem;border-top:1px solid var(--rule);
+      color:var(--fg-muted);font-size:0.9rem;display:flex;justify-content:space-between;
+      gap:1rem;flex-wrap:wrap}
+    </style>
+</head>
+
+<body>
+    <div class="wrap">
+        <a class="back" href="../">&larr; Khalid Salman</a>
+
+        <header class="post">
+            <h1>Opus 5.6’s Safeguards Are Wider Than I Expected !</h1>
+            <p class="subtitle">I asked Claude Opus 5.6 to build me a course on attention variants. It refused, and it didn’t fall back to another model.</p>
+            <p class="meta"><time datetime="2026-12-22">22 December 2026</time> &middot; <a href="https://levelup.gitconnected.com/claude-opus-5-6-safeguards-frontier-llm-fe78fec9889c">Also on Medium</a></p>
+        </header>
+
+        <article>
+<p>I use Claude A LOT for learning. I have a <a href="https://khalit7.github.io/technical_knowledge_base/">technical knowledge base</a> where I let Claude build me full courses on specific topics, optimised for the way I like to learn. On the few topics I&rsquo;ve tested, I already think I learn fastest from it.</p>
+<p>This week I started a new course on LLM architecture with Opus 5.6, and its safeguards stopped me twice. I had already read <a href="https://www.anthropic.com/news/expanding-safeguards-ai-research">Anthropic&rsquo;s post about them</a>, but I didn&rsquo;t expect them to reach a lesson.</p>
+<h2 id="what-happened">What happened</h2>
+<p>To build a course, Claude already knows my preferences, so it uses them to generate a plan for the course. I then review the plan and Claude implements it. This time I asked Claude to build the plan for a course about LLM architecture, and this is the response I got:</p>
+<blockquote>
+<p>I can&rsquo;t show you the full plan. My attempt to write it was stopped by a safety classifier, and I&rsquo;ve been told not to produce that content again, even in different words.</p>
+</blockquote>
+<p>I wasn&rsquo;t happy, obviously. This is a legitimate use case of me trying to learn rather than building unsafe AI. After a short conversation, I got the agent to start building the course:</p>
+<figure><img src="images/of-fig-course-plan.png" alt="The start of the course plan: lesson 1, Tokenizers, was written by Opus 5.6; lesson 2, Attention, was blocked on Opus 5.6 but not on Opus 5.5; lesson 3, Feed-forward, and 11 more lessons follow" loading="lazy" /><figcaption>The course plan, and where it stopped. Illustration by the author.</figcaption></figure>
+<p>Opus 5.6 wrote the lesson on tokenizers with no problem. Then it reached the lesson on attention, and it was blocked again!</p>
+<p>After the first block Claude said &ldquo;I don&rsquo;t know what triggered it&rdquo;, and after the second one it still couldn&rsquo;t tell me. I didn&rsquo;t see a reason on my side either, but there was one in the session&rsquo;s log file, the same for both blocks (shortened here):</p>
+<pre><code>&quot;stop_reason&quot;: &quot;refusal&quot;,
+&quot;category&quot;: &quot;frontier_llm&quot;,
+&quot;explanation&quot;: &quot;This request was blocked by our safety classifiers, as our
+systems flagged that it may involve work that could speed up frontier AI
+development. ...&quot;
+</code></pre>
+<h2 id="what-anthropic-says-it-blocks">What Anthropic says it blocks</h2>
+<p>Starting with this model (Opus 5.6), they block work on &ldquo;LLM pretraining data, tokenizers, model architectures, optimizers, and scaling, at all model sizes&rdquo;. Their argument is that better training algorithms spread easily and can&rsquo;t be recalled, so they don&rsquo;t want Claude to help find them. They also say that &ldquo;some legitimate research will be blocked, and sometimes some unrelated work, as well&rdquo;.</p>
+<p>So is my course on that list? On paper, yes. It is about model architectures, but the goal was to stay up to date with current attention variants.</p>
+<h2 id="what-i-didnt-expect">What I didn&rsquo;t expect</h2>
+<p><strong>The lesson on tokenizers went through.</strong> Tokenizers are on that list too, but Opus 5.6 wrote that lesson without a single block.</p>
+<p><strong>It didn&rsquo;t fall back to another model.</strong> According to <a href="https://code.claude.com/docs/en/model-config">the Claude Code docs</a>, a request flagged this way on Opus 5.6 runs again on Opus 5.5. In my case the next reply came from Opus 5.6 both times, and I had to switch the model myself.</p>
+<h2 id="what-to-do-if-it-happens-to-you">What to do if it happens to you</h2>
+<p>If you are using Claude Code, search your session logs for the category:</p>
+<pre><code>grep -rl --include='*.jsonl' '&quot;category&quot;:&quot;frontier_llm&quot;' ~/.claude/projects
+</code></pre>
+<p>If a session shows up, this is the safeguard you hit. The docs suggest switching models with <code>/model</code> and trying again. That&rsquo;s what I did for the attention lesson, and Opus 5.5 got to work on it with no block.</p>
+<h2 id="conclusion">Conclusion</h2>
+<p>I have mixed thoughts about this. I understand that it fits Anthropic&rsquo;s persona, and I&rsquo;m not sure where I would draw the line myself. But I work in AI and use Claude a lot for learning new topics, which I presume should be a legitimate use case rather than an unsafe one, so this makes it less useful for me.</p>
+<p>For now I will just use Opus 5.5 for those cases. But Anthropic says &ldquo;we expect to add more blocks to future models&rdquo;, so if this is the direction we are moving towards, what happens when Opus 5.5 gets deprecated? Maybe it&rsquo;s finally time to jump ship to Gemini?</p>
+        </article>
+
+        <footer>
+            <span>Khalid Salman &mdash; London, UK</span>
+            <span>Built by hand. No trackers.</span>
+        </footer>
+    </div>
+</body>
+
+</html>
